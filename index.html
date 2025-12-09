@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Game - Final</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com/css2">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onclick="tryPlayMenuMusic()" onmousemove="tryPlayMenuMusic()" onkeypress="tryPlayMenuMusic()">
+
+    <div id="timeskip-screen" onclick="handleAction()">
+        <div id="timeskip-text" class="cursor"></div>
+        <div id="timeskip-hint" class="click-hint">(Click để tiếp tục)</div>
+    </div>
+
+    <div id="item-screen" onclick="handleAction()">
+        <div class="sunburst"></div>
+        <img id="item-image" src="" alt="Item">
+        <div id="item-text">ITEM GET!</div>
+        <div class="click-hint" style="display: block; margin-top: 10px; color: #fff;">(Click để tiếp tục)</div>
+    </div>
+
+    <div class="game-container">
+      <div id="main-menu">
+        <h1 class="game-title">POKÉMON UNOVA</h1>
+        
+        <div class="menu-box">
+            <div class="menu-option" onclick="chooseOption('story')">
+                <span class="pointer">▶</span> CHƠI CỐT TRUYỆN
+            </div>
+            
+           <a href="https://to3-12a2.github.io/banthus3/" class="menu-option">
+                <span class="pointer">▶</span> VÀO GAME
+            </a>
+        </div>
+        
+        <p class="guide-text">(Click chuột để chọn)</p>
+    </div>
+
+      <div class="dialogue-wrapper" id="dialogue-wrapper">
+            <div id="portrait-center" class="character-portrait center-pos"></div>
+            <div id="portrait-side" class="character-portrait side-pos"></div>
+            <div class="game-dialogue-box">
+                <div class="name-tag">NAME</div>
+                <div id="text-display" class="cursor"></div>
+                <button class="retry-btn" onclick="handleAction()">Tiếp tục ▼</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
